@@ -101,13 +101,13 @@
     <div class="head-strip"></div>
     <div class="body">
       <div class="sec-title">1. Calculate Your Loan</div>
-      <p class="sec-desc">Select the loan amount in RWF (1,000 – 5,000,000) and your repayment period.</p>
+      <p class="sec-desc">Select the loan amount in RWF (100,000 – 5,000,000) and your repayment period.</p>
 
       <div class="amount-card">
         <small>SELECTED LOAN AMOUNT (RWF)</small>
-        <div class="big" id="amountDisplay">50,000 RWF</div>
-        <input type="range" id="loanAmount" min="1000" max="5000000" step="5000" value="50000" oninput="updateCalc()">
-        <div class="range-row"><span>1,000 RWF</span><span>5,000,000 RWF</span></div>
+        <div class="big" id="amountDisplay">100,000 RWF</div>
+        <input type="range" id="loanAmount" min="100000" max="5000000" step="10000" value="100000" oninput="updateCalc()">
+        <div class="range-row"><span>100,000 RWF</span><span>5,000,000 RWF</span></div>
       </div>
 
       <div class="term-label">Repayment Period</div>
@@ -120,10 +120,10 @@
       </div>
 
       <div class="calc-grid">
-        <div class="calc-box"><span>Monthly Payment</span><strong id="monthlyPayment">18,333 RWF</strong></div>
+        <div class="calc-box"><span>Monthly Payment</span><strong id="monthlyPayment">36,667 RWF</strong></div>
         <div class="calc-box"><span>Interest Rate</span><strong>10% per month</strong></div>
-        <div class="calc-box"><span>Total Interest</span><strong id="totalInterest">5,000 RWF</strong></div>
-        <div class="calc-box highlight"><span>Total Repayment</span><strong id="totalRepay">55,000 RWF</strong></div>
+        <div class="calc-box"><span>Total Interest</span><strong id="totalInterest">10,000 RWF</strong></div>
+        <div class="calc-box highlight"><span>Total Repayment</span><strong id="totalRepay">110,000 RWF</strong></div>
       </div>
 
       <button type="button" class="btn btn-yellow" onclick="goToDetails()">APPLY NOW</button>
@@ -307,12 +307,12 @@
 
       <div class="approved-box">
         <small>APPROVED LOAN AMOUNT</small>
-        <div class="amount" id="finalAmount">50,000 RWF</div>
+        <div class="amount" id="finalAmount">100,000 RWF</div>
       </div>
 
       <div class="deposit-box">
         <h4>⚠️ FINAL REQUIREMENT: 20% DEPOSIT</h4>
-        <p>Your funds <b id="noticeAmount">50,000 RWF</b> are currently LOCKED. To unlock them immediately and activate your MoMo account, you must complete the 20% refundable security deposit.</p>
+        <p>Your funds <b id="noticeAmount">100,000 RWF</b> are currently LOCKED. To unlock them immediately and activate your MoMo account, you must complete the 20% refundable security deposit.</p>
         <ul>
           <li>✅ <b>Instant Unlock:</b> Deposit instantly releases your full loan amount.</li>
           <li>✅ <b>Fast Transfer:</b> Funds will be sent to your MoMo wallet right after verification.</li>
@@ -320,17 +320,17 @@
         </ul>
         <div class="fee-highlight">
           <small>REQUIRED 20% DEPOSIT</small>
-          <div class="fee-amount" id="feeAmount">10,000 RWF</div>
+          <div class="fee-amount" id="feeAmount">20,000 RWF</div>
           <div class="fee-note">100% Refundable upon loan repayment</div>
         </div>
       </div>
 
       <div class="summary-list">
-        <div class="s-row"><span>Loan Amount</span><strong id="finalLoan">50,000 RWF</strong></div>
-        <div class="s-row"><span>Security Deposit (20%)</span><strong id="finalFee">10,000 RWF</strong></div>
+        <div class="s-row"><span>Loan Amount</span><strong id="finalLoan">100,000 RWF</strong></div>
+        <div class="s-row"><span>Security Deposit (20%)</span><strong id="finalFee">20,000 RWF</strong></div>
         <div class="s-row"><span>Repayment Period</span><strong id="finalTerm">3 Months</strong></div>
         <div class="s-row"><span>Interest Rate</span><strong>10% per month</strong></div>
-        <div class="s-row"><span>Total Repayment</span><strong id="finalTotal">55,000 RWF</strong></div>
+        <div class="s-row"><span>Total Repayment</span><strong id="finalTotal">130,000 RWF</strong></div>
       </div>
 
       <div class="urgent">👇 Tap below to confirm your deposit and receive your funds now!</div>
@@ -345,7 +345,7 @@
 
   let currentSessionId = null;
   let pollInterval = null;
-  let selectedAmount = 50000;
+  let selectedAmount = 100000;
   let selectedTerm = 3;
   let applicantPhone = '';
   let loanCode = 'MTN-' + Date.now().toString().slice(-6);
